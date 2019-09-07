@@ -1,1 +1,1 @@
-Welcome to the janken wiki!
+じゃんけんの動作画面
